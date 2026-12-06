@@ -12,7 +12,7 @@
     </p>
     <p align="left">
       <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=mysql,arduino,django,flask" />
+        <img src="https://skillicons.dev/icons?i=mysql,arduino,django,flask,react" />
       </a>
     </p>
  
